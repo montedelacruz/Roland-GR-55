@@ -1,0 +1,115 @@
+.gr55-tier {
+  border: 1px solid #333;
+  border-radius: 0.4rem;
+  padding: 0.75rem 1rem 1rem;
+  margin: 0 0 1rem;
+}
+
+.gr55-tier--primary {
+  border-width: 2px;
+  padding: 1rem 1.25rem 1.25rem;
+}
+
+.gr55-tier--primary .gr55-field {
+  font-size: 0.95rem;
+}
+
+.gr55-tier--secondary {
+  opacity: 0.9;
+}
+
+.gr55-tier--secondary .gr55-field {
+  font-size: 0.8rem;
+}
+
+.gr55-tier__title {
+  margin: 0 0 0.5rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  opacity: 0.7;
+}
+
+.gr55-string-row {
+  border: 1px solid #333;
+  border-radius: 0.4rem;
+  padding: 0.75rem 1rem 1rem;
+  margin: 0 0 1rem;
+}
+
+.gr55-string-row__label {
+  margin: 0 0 0.5rem;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  opacity: 0.7;
+}
+
+.gr55-string-row__sliders {
+  display: flex;
+  gap: 1rem;
+}
+
+.gr55-string-slider {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.gr55-string-slider__input {
+  writing-mode: vertical-lr;
+  direction: rtl;
+  width: 1.4rem;
+  height: 5rem;
+}
+
+.gr55-string-slider__number {
+  font-size: 0.75rem;
+  opacity: 0.7;
+}
+
+.gr55-collapsible-tier__toggle,
+.gr55-accordion__header {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: none;
+  border: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  padding: 0.25rem 0;
+  text-align: left;
+}
+
+.gr55-collapsible-tier__toggle {
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.gr55-collapsible-tier__sections {
+  margin-top: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.gr55-accordion {
+  border: 1px solid #2a2a2a;
+  border-radius: 0.35rem;
+  padding: 0.4rem 0.75rem;
+}
+
+.gr55-accordion__header {
+  font-size: 0.85rem;
+}
+
+.gr55-accordion .gr55-field-list {
+  margin-top: 0.5rem;
+}
+
+.gr55-disclosure-arrow {
+  display: inline-block;
+  width: 0.8rem;
+}

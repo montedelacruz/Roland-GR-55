@@ -1,0 +1,158 @@
+.gr55-panel {
+  padding: 2rem;
+}
+
+.gr55-panel--center {
+  max-width: 32rem;
+  margin: 4rem auto;
+  text-align: center;
+}
+
+.gr55-error {
+  color: #d33;
+}
+
+.gr55-progress {
+  width: 100%;
+  height: 0.5rem;
+  background: #333;
+  border-radius: 0.25rem;
+  overflow: hidden;
+}
+
+.gr55-progress__bar {
+  height: 100%;
+  background: #4caf50;
+  transition: width 0.15s ease-out;
+}
+
+.gr55-button {
+  padding: 0.4rem 0.9rem;
+  border-radius: 0.35rem;
+  border: 1px solid #555;
+  background: #2a2a2a;
+  color: inherit;
+  cursor: pointer;
+}
+
+.gr55-button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+.gr55-button--primary {
+  background: #3d7cff;
+  border-color: #3d7cff;
+  color: #fff;
+}
+
+.gr55-button--small {
+  padding: 0.2rem 0.5rem;
+  font-size: 0.8rem;
+}
+
+.gr55-library {
+  padding: 1rem 2rem;
+}
+
+.gr55-library__header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.gr55-library__header-actions {
+  margin-left: auto;
+  display: flex;
+  gap: 0.5rem;
+}
+
+.gr55-carry-badge {
+  background: #443;
+  padding: 0.25rem 0.6rem;
+  border-radius: 0.3rem;
+  font-size: 0.85rem;
+}
+
+.gr55-default-badge {
+  font-size: 0.85rem;
+  opacity: 0.8;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.gr55-link-button {
+  background: none;
+  border: none;
+  color: #6ea8fe;
+  cursor: pointer;
+  padding: 0;
+  font-size: inherit;
+  text-decoration: underline;
+}
+
+.gr55-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.gr55-table th {
+  text-align: left;
+  padding: 0.4rem 0.6rem;
+  border-bottom: 1px solid #444;
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+.gr55-row td {
+  padding: 0.25rem 0.6rem;
+  border-bottom: 1px solid #2a2a2a;
+}
+
+.gr55-row--dirty {
+  background: rgba(255, 200, 0, 0.06);
+}
+
+.gr55-drag-handle {
+  cursor: grab;
+  opacity: 0.5;
+  width: 1.5rem;
+  text-align: center;
+}
+
+.gr55-name-button {
+  background: none;
+  border: none;
+  color: inherit;
+  cursor: text;
+  padding: 0.15rem 0.3rem;
+  text-align: left;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.gr55-name-input {
+  background: #1a1a1a;
+  color: inherit;
+  border: 1px solid #666;
+  border-radius: 0.25rem;
+  padding: 0.15rem 0.3rem;
+  width: 10rem;
+}
+
+.gr55-dirty-dot {
+  width: 0.4rem;
+  height: 0.4rem;
+  border-radius: 50%;
+  background: #f5a623;
+  display: inline-block;
+}
+
+.gr55-actions {
+  display: flex;
+  gap: 0.35rem;
+}

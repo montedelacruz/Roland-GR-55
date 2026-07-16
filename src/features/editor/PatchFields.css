@@ -1,0 +1,61 @@
+.gr55-struct-group {
+  border: 1px solid #333;
+  border-radius: 0.4rem;
+  padding: 0.75rem 1rem 1rem;
+  margin: 0 0 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  align-content: flex-start;
+}
+
+.gr55-struct-group legend {
+  padding: 0 0.4rem;
+  opacity: 0.75;
+  font-size: 0.85rem;
+}
+
+.gr55-struct-group .gr55-struct-group {
+  flex-basis: 100%;
+}
+
+.gr55-field-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+}
+
+.gr55-field {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  min-height: 1.8rem;
+}
+
+.gr55-field span:first-child {
+  opacity: 0.8;
+  white-space: nowrap;
+}
+
+.gr55-field input[type="number"] {
+  width: 4.5rem;
+}
+
+.gr55-field input[type="text"] {
+  width: 10rem;
+}
+
+.gr55-field select {
+  max-width: 14rem;
+}
+
+.gr55-field__formatted {
+  opacity: 0.6;
+  font-size: 0.8rem;
+}
+
+.gr55-field--boolean {
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+}

@@ -1,0 +1,30 @@
+.gr55-pitch-shift-grid {
+  border: 1px solid #333;
+  border-radius: 0.4rem;
+  padding: 0.5rem 1rem;
+  margin: 0 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.gr55-pitch-shift-grid__row {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.gr55-pitch-shift-grid__row-label {
+  width: 3rem;
+  flex: none;
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+
+.gr55-pitch-shift-grid .gr55-field-list {
+  gap: 0.5rem 0.75rem;
+}
+
+.gr55-modeling-mode {
+  margin-top: 0.75rem;
+}
